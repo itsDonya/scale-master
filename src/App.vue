@@ -1,7 +1,9 @@
 <script setup></script>
 
 <template>
-  <h1>Scale Master</h1>
+  <v-app>
+    <!-- <v-toolbar border density="comfortable" title="Scale Master"></v-toolbar> -->
+  </v-app>
 </template>
 
 <style scoped></style>
